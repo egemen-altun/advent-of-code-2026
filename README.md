@@ -9,5 +9,6 @@ Each day has its own folder with a `solution.py` that reads `input.txt` and prin
 | 1 | Dusty Shed | 2 |
 | 2 | Fulminating Farmland | 2 |
 | 3 | Foggy Forest | 2 |
+| 4 | Perilous Pier | 2 |
 
 Day 1 is a frequency count. Day 2 uses modular arithmetic on a repeating six-color track, and a greedy choice for part 2.
