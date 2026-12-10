@@ -12,5 +12,6 @@ Each day has its own folder with a `solution.py` that reads `input.txt` and prin
 | 4 | Perilous Pier | 2 |
 | 5 | Rhythmic Factory | 2 |
 | 8 | Word Pass | 2 |
+| 10 | Icy Expanse | 2 |
 
 Day 1 is a frequency count. Day 2 uses modular arithmetic on a repeating six-color track, and a greedy choice for part 2.
